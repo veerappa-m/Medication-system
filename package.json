@@ -1,0 +1,11 @@
+{
+  "name": "take-your-meds-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Vercel-ready demo for Take Your Meds",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node -e \"console.log('Static site: no compilation is required.')\""
+  }
+}
